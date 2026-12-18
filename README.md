@@ -74,7 +74,7 @@ Free, self-hosted reverse email lookup. Paste an email and watch a profile build
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td>
 
 **[🛡️ security-checkup](https://github.com/Toxic-Joker/security-checkup)**
 
@@ -83,6 +83,18 @@ Claude Code skill that runs a read-only security checkup of a Windows PC, local 
 ![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=flat-square&logo=powershell&logoColor=00FF66)
 ![Bash](https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=00FF66)
 ![Claude Code](https://img.shields.io/badge/Claude_Code_skill-000000?style=flat-square&logo=claude&logoColor=00FF66)
+
+</td>
+<td>
+
+**🔒 HomeLab** *(private)*
+
+A €110 used Dell OptiPlex turned into a self-hosted security and learning lab, with every change documented and verified. Tailscale-only access, Pi-hole with a recursive Unbound resolver, all in Docker; moving to Proxmox VE with a Wazuh SIEM next.
+
+![Proxmox](https://img.shields.io/badge/Proxmox-000000?style=flat-square&logo=proxmox&logoColor=00FF66)
+![Tailscale](https://img.shields.io/badge/Tailscale-000000?style=flat-square&logo=tailscale&logoColor=00FF66)
+![Pi-hole](https://img.shields.io/badge/Pi--hole-000000?style=flat-square&logo=pihole&logoColor=00FF66)
+![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-000000?style=flat-square&logo=wazuh&logoColor=00FF66)
 
 </td>
 </tr>
