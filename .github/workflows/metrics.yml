@@ -9,8 +9,16 @@ jobs:
     permissions:
       contents: write
     steps:
+      # The action uses a local "metrics:3.34.0" image if one exists, so load
+      # the tested image by digest instead of letting it pull a movable tag.
+      - run: |
+          IMAGE=ghcr.io/lowlighter/metrics@sha256:b8013996b12be3ea049fad2e18db6b31083575a197e43ed63a690a094b9164fb
+          docker pull --quiet "$IMAGE"
+          docker tag "$IMAGE" metrics:3.34.0
+
       - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
+          use_prebuilt_image: "no"
           filename: metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           output_action: gist
